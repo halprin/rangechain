@@ -4,7 +4,7 @@ import (
 	"errors"
 	"iter"
 
-	"github.com/halprin/rangechain/internal/generator"
+	"github.com/halprin/rangechain/v2/internal/generator"
 )
 
 // Slice serializes the chain into a slice and returns it. Also returns an error if any previous chain method generated one. On error, the slice is filled in until the error was encountered.

@@ -1,4 +1,4 @@
-module github.com/halprin/rangechain
+module github.com/halprin/rangechain/v2
 
 go 1.27
 

@@ -1,6 +1,6 @@
 # rangechain
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/halprin/rangechain.svg)](https://pkg.go.dev/github.com/halprin/rangechain)
+[![Go Reference](https://pkg.go.dev/badge/github.com/halprin/rangechain/v2.svg)](https://pkg.go.dev/github.com/halprin/rangechain/v2)
 
 Chain together lazily computed modifications to range-able containers.
 E.g. slices, maps, channels, and iterators.
@@ -9,17 +9,22 @@ E.g. slices, maps, channels, and iterators.
 
 ## Install
 
-Require `github.com/halprin/rangechain` in your `go.mod` file or use `go` to add it.
+Require `github.com/halprin/rangechain/v2` in your `go.mod` file or use `go` to add it.
 ```shell
-$ go get github.com/halprin/rangechain
+$ go get github.com/halprin/rangechain/v2
 ```
+
+The `/v2` suffix is required. Without it, Go installs v1, the old `interface{}` API.
+Use v2.1.0 or later. The `v2.0.0` tag declared the wrong module path, so Go can't install it.
 
 ## API
 
 Start by importing the package.
 ```go
-import "github.com/halprin/rangechain"
+import "github.com/halprin/rangechain/v2"
 ```
+
+The package name is still `rangechain`, so calls look like `rangechain.FromSlice(...)`.
 
 ### Examples
 
@@ -123,7 +128,7 @@ chain := rangechain.FromSlice(container)
 |----------------|--------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `FromSlice`    | • `slice []T` - A slice to start the chain.                  | Starts the chain with the supplied slice. Pass `arr[:]` for an array. Chaining and terminating methods can now be called on the result.                                                                     |
 | `FromChannel`  | • `channel <-chan T` - A channel to start the chain.         | Starts the chain with the supplied channel. Chaining and terminating methods can now be called on the result.                                                                                               |
-| `FromMap`      | • `aMap map[K]V` - A map to start the chain.                 | Starts the chain with the supplied map. Each chain element is a `keyvalue.KeyValuer[K, V]` from `github.com/halprin/rangechain/keyvalue`. Chaining and terminating methods can now be called on the result. |
+| `FromMap`      | • `aMap map[K]V` - A map to start the chain.                 | Starts the chain with the supplied map. Each chain element is a `keyvalue.KeyValuer[K, V]` from `github.com/halprin/rangechain/v2/keyvalue`. Chaining and terminating methods can now be called on the result. |
 | `FromIterator` | • `anIterator iter.Seq[T]` - An iterator to start the chain. | Starts the chain with the supplied iterator. Chaining and terminating methods can now be called on the result.                                                                                              |
 
 From there, you can call a plethora of additional methods to modify the container passed in originally. The methods fall into one of two categories: chaining or terminating.
