@@ -1,6 +1,6 @@
 package rangechain
 
-import "github.com/halprin/rangechain/internal/generator"
+import "github.com/halprin/rangechain/v2/internal/generator"
 
 // MapParallel is like Map, but invocations run concurrently. There is overhead to running in parallel so benchmark to ensure you benefit from this version.
 func (receiver *Link[T]) MapParallel[U any](mapFunction func(T) (U, error)) *Link[U] {

@@ -4,8 +4,8 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/halprin/rangechain/internal/generator"
-	"github.com/halprin/rangechain/keyvalue"
+	"github.com/halprin/rangechain/v2/internal/generator"
+	"github.com/halprin/rangechain/v2/keyvalue"
 	"github.com/stretchr/testify/assert"
 )
 

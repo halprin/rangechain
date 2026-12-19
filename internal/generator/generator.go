@@ -6,7 +6,7 @@ import (
 	"iter"
 	"maps"
 
-	"github.com/halprin/rangechain/keyvalue"
+	"github.com/halprin/rangechain/v2/keyvalue"
 )
 
 // Exhausted is returned as an expected error from the generators to designate an end of the generator.

@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/halprin/rangechain/keyvalue"
+	"github.com/halprin/rangechain/v2/keyvalue"
 )
 
 func TestFunStuff(t *testing.T) {

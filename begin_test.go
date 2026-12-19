@@ -5,7 +5,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/halprin/rangechain/keyvalue"
+	"github.com/halprin/rangechain/v2/keyvalue"
 	"github.com/stretchr/testify/assert"
 )
 

@@ -2,6 +2,10 @@
 //
 // rangechain uses Go 1.27 generic methods, so no type assertions are needed.
 //
+// Import it with the /v2 suffix. The package name is still rangechain.
+//
+//	import "github.com/halprin/rangechain/v2"
+//
 // # Start the Chain
 //
 // To start the chain, use the `From*` functions. They take a range-able container, and you'll pick the appropriate one for the type of container.

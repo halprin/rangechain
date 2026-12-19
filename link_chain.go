@@ -3,8 +3,8 @@ package rangechain
 import (
 	"sort"
 
-	"github.com/halprin/rangechain/internal/generator"
-	"github.com/halprin/rangechain/internal/helper"
+	"github.com/halprin/rangechain/v2/internal/generator"
+	"github.com/halprin/rangechain/v2/internal/helper"
 )
 
 // Map runs the `mapFunction` parameter against all the values in the chain. In that function, return what you want to change the value into or an optional error.

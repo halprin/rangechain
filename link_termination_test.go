@@ -5,7 +5,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/halprin/rangechain/internal/generator"
+	"github.com/halprin/rangechain/v2/internal/generator"
 	"github.com/stretchr/testify/assert"
 )
 
